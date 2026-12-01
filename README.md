@@ -39,7 +39,7 @@ You can view a fully working demo at [demo-nextjs-with-supabase.vercel.app](http
 
 ## Deploy PulseNow to Cloudflare Workers
 
-Connect this repository to the Worker named `pulsenow`. Use the repository root and Node.js 22.
+Connect this repository to the production Worker named `pulse` in the production Cloudflare account. Use the repository root and Node.js 22.
 
 | Workers Builds setting | Value |
 | --- | --- |
