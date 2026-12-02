@@ -4,7 +4,7 @@
  * numbers shown to the player always match what the server enforces.
  */
 
-export const MIN_DEPOSIT = 500;
+export const MIN_DEPOSIT = 1000;
 export const MAX_DEPOSIT = 20000;
 
 /** Per-bet limits, enforced by every game handler in lib/actions/games.ts. */
