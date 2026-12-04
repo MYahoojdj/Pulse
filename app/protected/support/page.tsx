@@ -131,7 +131,7 @@ export default async function SupportPage() {
           {/* ── Footer note ── */}
           <div className="rounded-2xl border border-white/[0.04] bg-white/[0.02] p-3 text-center">
             <p className="text-[11px] text-white/25">
-              PulseNow{contacts.email && ` · ${contacts.email}`}
+              Kk777{contacts.email && ` · ${contacts.email}`}
             </p>
           </div>
 

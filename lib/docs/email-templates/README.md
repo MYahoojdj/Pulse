@@ -14,13 +14,13 @@ allow-list.
 |------|-------------------|----------------|---------|
 | [`confirm-signup.html`](./confirm-signup.html) | **Confirm signup** | `Confirm your email address` | sign-up (required) |
 | [`reset-password.html`](./reset-password.html) | **Reset password** | `Your password reset code` | forgot password (required) |
-| [`magic-link.html`](./magic-link.html) | **Magic Link** | `Your PulseNow sign-in code` | unused — paste anyway |
+| [`magic-link.html`](./magic-link.html) | **Magic Link** | `Your Kk777 sign-in code` | unused — paste anyway |
 | [`email-change.html`](./email-change.html) | **Change Email Address** | `Confirm your new email address` | unused — paste anyway |
-| [`reauthentication.html`](./reauthentication.html) | **Reauthentication** | `Your PulseNow confirmation code` | unused — paste anyway |
+| [`reauthentication.html`](./reauthentication.html) | **Reauthentication** | `Your Kk777 confirmation code` | unused — paste anyway |
 
 The last three flows don't exist in the app today. Pasting them anyway means that if
 one is ever triggered (or a setting like *Secure password change* is switched on), the
-user gets a PulseNow-branded code instead of Supabase's default link email.
+user gets a Kk777-branded code instead of Supabase's default link email.
 
 **Where to paste:** Supabase Dashboard → **Authentication → Emails → Templates**, pick
 the template, put the subject in the **Subject** field and the file's markup in the

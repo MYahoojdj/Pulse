@@ -118,7 +118,7 @@ function proofAttachment(dataUrl: string | null): Attachment | null {
 
 async function post(url: string, embed: Embed, file?: Attachment | null) {
   const payload = {
-    username: "PulseNow",
+    username: "Kk777",
     embeds: [embed],
     // Player-controlled text (names, reasons) must never ping @everyone.
     allowed_mentions: { parse: [] },
@@ -332,7 +332,7 @@ export async function sendDiscordTest(url: string, kind: DiscordKind, sentBy: st
     .map(([, e]) => e.label)
     .join(", ");
   await post(url, {
-    title: "🔔 PulseNow test notification",
+    title: "🔔 Kk777 test notification",
     color: COLORS.requested,
     url: adminFinanceUrl(),
     fields: [

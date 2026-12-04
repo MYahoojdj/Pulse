@@ -63,7 +63,7 @@ export function normalizeSupportContacts(input: Partial<SupportContacts>): {
     }
   }
   if (telegram && !TELEGRAM_PATTERN.test(telegram)) {
-    errors.telegram = "Enter a Telegram username like @PulseNowSupport";
+    errors.telegram = "Enter a Telegram username like @Kk777Support";
   }
 
   return { contacts: { email, phone, whatsapp, telegram }, errors };

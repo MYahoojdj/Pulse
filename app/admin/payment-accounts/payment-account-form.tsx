@@ -352,7 +352,7 @@ export function PaymentAccountForm({ mode, accountId, initialData }: PaymentAcco
                 </div>
 
                 <Field label="Merchant number (merchNo)" hint="Leave blank to use SOLID_PAY_MERCHANT_NO from the environment">
-                  <TextInput value={merchNo} onChange={setMerchNo} placeholder="pulsenow" mono />
+                  <TextInput value={merchNo} onChange={setMerchNo} placeholder="Kk777" mono />
                 </Field>
 
                 <div className="grid gap-4 sm:grid-cols-2">

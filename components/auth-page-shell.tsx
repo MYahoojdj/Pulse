@@ -39,10 +39,10 @@ export function AuthPageShell({
       </div>
 
       <header className="relative z-10 flex items-center justify-between px-5 py-4 md:px-10 md:py-5">
-        <Link href="/" aria-label="PulseNow home">
+        <Link href="/" aria-label="Kk777 home">
           <Image
             src="/brand/logo.svg"
-            alt="PulseNow"
+            alt="Kk777"
             width={150}
             height={40}
             className="h-12 w-auto object-contain lg:h-15"

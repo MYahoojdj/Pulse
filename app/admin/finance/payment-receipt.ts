@@ -188,7 +188,7 @@ export async function renderReceipt(d: ReceiptData): Promise<Blob> {
   ctx.fillStyle = TEXT;
   ctx.textAlign = "left";
   ctx.font = font(800, 40);
-  ctx.fillText("PulseNow", brandX, 96);
+  ctx.fillText("Kk777", brandX, 96);
   ctx.textAlign = "right";
   ctx.fillStyle = FAINT;
   ctx.font = font(700, 22);
@@ -284,7 +284,7 @@ export async function renderReceipt(d: ReceiptData): Promise<Blob> {
   ctx.textAlign = "center";
   ctx.fillStyle = MUTED;
   ctx.font = font(600, 28);
-  ctx.fillText("Thank you for playing with PulseNow", cx, H - 104);
+  ctx.fillText("Thank you for playing with Kk777", cx, H - 104);
   ctx.fillStyle = FAINT;
   ctx.font = font(500, 22);
   ctx.fillText(

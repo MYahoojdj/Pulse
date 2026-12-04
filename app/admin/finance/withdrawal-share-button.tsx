@@ -116,7 +116,7 @@ function ShareDialog({ withdrawal: w, onClose }: { withdrawal: ShareableWithdraw
   const [note, setNote] = useState<string | null>(null);
 
   const reference = paymentReference(w.id);
-  const fileName = `pulsenow-${reference.toLowerCase()}.png`;
+  const fileName = `kk777-${reference.toLowerCase()}.png`;
   const waNumber = toWhatsAppNumber(number);
 
   useEffect(() => {

@@ -45,7 +45,7 @@ export default async function AdminShell({
                                     Control Room
                                 </p>
                                 <p className="text-base font-bold tracking-tight text-foreground md:text-lg">
-                                    PulseNow Admin
+                                    Kk777 Admin
                                 </p>
                             </div>
                         </Link>

@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { AuthLink } from "@/components/auth/auth-link";
 
 export const metadata: Metadata = {
-  title: { template: "%s — PulseNow", default: "Legal — PulseNow" },
+  title: { template: "%s — Kk777", default: "Legal — Kk777" },
 };
 
 export default function LegalLayout({ children }: { children: React.ReactNode }) {
@@ -17,7 +17,7 @@ export default function LegalLayout({ children }: { children: React.ReactNode })
           <Link href="/">
             <Image
               src="/brand/logo.svg"
-              alt="PulseNow"
+              alt="Kk777"
               width={130}
               height={50}
               className="h-12 lg:h-15 w-auto object-contain"
@@ -53,7 +53,7 @@ export default function LegalLayout({ children }: { children: React.ReactNode })
           <Link href="/" className="text-[11px] text-white/28 transition-colors hover:text-white/60">← Home</Link>
           <AuthLink view="login" className="text-[11px] text-white/28 transition-colors hover:text-white/60">Login</AuthLink>
           <AuthLink view="signup" className="text-[11px] text-white/28 transition-colors hover:text-white/60">Sign Up</AuthLink>
-          <span className="text-[11px] text-white/15">© 2025 PulseNow</span>
+          <span className="text-[11px] text-white/15">© 2025 Kk777</span>
         </div>
       </footer>
     </div>

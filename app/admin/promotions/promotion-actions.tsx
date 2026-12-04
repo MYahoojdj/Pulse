@@ -161,7 +161,7 @@ const TEMPLATES: Template[] = [
     defaults: {
       title: "New Game Just Dropped",
       description: "Generic new game modal announcement",
-      content: "A brand new game is live on PulseNow. Try it now and discover a fresh way to win big. Provably fair, instant payouts.",
+      content: "A brand new game is live on Kk777. Try it now and discover a fresh way to win big. Provably fair, instant payouts.",
       type: "modal",
       show_frequency: "once",
       bg_color: "#0a0d1e",

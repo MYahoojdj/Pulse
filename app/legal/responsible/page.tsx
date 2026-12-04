@@ -53,13 +53,13 @@ export default function ResponsiblePage() {
         <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.32em] text-[#f29a0b]/70">Player Protection</p>
         <h1 className="text-[32px] font-black tracking-tight text-[#f4f1ff]">Responsible Gambling</h1>
         <p className="mt-4 text-[14px] leading-relaxed text-white/50">
-          PulseNow is committed to providing a safe and enjoyable gambling environment.
+          Kk777 is committed to providing a safe and enjoyable gambling environment.
           We take problem gambling seriously and provide tools and resources to help you stay in control.
         </p>
       </div>
 
       <Section title="Our Commitment">
-        <Item>PulseNow is strictly for players aged 18 and over. We verify age during registration and reserve the right to conduct further age verification at any time.</Item>
+        <Item>Kk777 is strictly for players aged 18 and over. We verify age during registration and reserve the right to conduct further age verification at any time.</Item>
         <Item>We do not target vulnerable individuals or those who have self-excluded from gambling services.</Item>
         <Item>We train our support team to recognise signs of problem gambling and respond appropriately.</Item>
         <Item>We provide tools to help you set limits on your gambling activity — these can only be tightened, never immediately relaxed.</Item>
@@ -176,7 +176,7 @@ export default function ResponsiblePage() {
 
       {/* Contact CTA */}
       <div className="mt-10 rounded-2xl border border-[#f29a0b]/20 bg-[#f29a0b]/6 p-6 text-center">
-        <p className="text-[14px] font-bold text-white/75">Need to talk to someone at PulseNow?</p>
+        <p className="text-[14px] font-bold text-white/75">Need to talk to someone at Kk777?</p>
         <p className="mt-1 text-[13px] text-white/40">
           Our support team is available 24/7 and can help you access any of the tools above.
         </p>

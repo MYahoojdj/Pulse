@@ -228,7 +228,7 @@ export function LoginForm({
             </div>
 
             <div className="mt-5 text-center text-sm text-white/45">
-              New to PulseNow?{" "}
+              New to Kk777?{" "}
               <button
                 type="button"
                 onClick={() => switchTo("signup", "/auth/sign-up")}

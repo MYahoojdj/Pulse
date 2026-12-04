@@ -4,7 +4,7 @@ export default function ProtectedLoading() {
             <div className="flex flex-col items-center gap-6">
                 <img
                     src="/brand/logo-icon.png"
-                    alt="PulseNow"
+                    alt="Kk777"
                     className="h-16 w-auto animate-pulse"
                 />
                 <div className="flex gap-2">

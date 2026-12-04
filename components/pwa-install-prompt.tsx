@@ -173,7 +173,7 @@ export function PWAInstallPrompt() {
     installState === "prompting"
       ? "Opening Chrome install prompt..."
       : installState === "accepted"
-        ? "Installing PulseNow..."
+        ? "Installing Kk777..."
         : installState === "installed"
           ? "Installed"
           : installState === "unavailable"
@@ -201,7 +201,7 @@ export function PWAInstallPrompt() {
             <div className="flex h-[72px] w-[72px] items-center justify-center overflow-hidden rounded-[18px] border border-bp-accent/20 bg-bp-accent/10 shadow-[0_0_40px_rgba(242,154,11,0.18)]">
               <Image
                 src="/brand/fav-icons/android-chrome-192x192.png"
-                alt="PulseNow"
+                alt="Kk777"
                 width={56}
                 height={56}
                 className="h-14 w-14 object-contain"
@@ -210,7 +210,7 @@ export function PWAInstallPrompt() {
           </div>
 
           <p className="mb-1 text-center text-[18px] font-black tracking-tight text-bp-text">
-            Install PulseNow
+            Install Kk777
           </p>
           <p className="mb-5 text-center text-[13px] leading-relaxed text-white/45">
             {statusText}

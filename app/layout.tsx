@@ -11,7 +11,7 @@ const ogImage = `${siteUrl}/brand/og-image.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "PulseNow — Provably Fair Crypto Casino",
+  title: "Kk777 — Provably Fair Crypto Casino",
   description: "Provably Fair · Instant Withdrawals · 1% House Edge.",
   manifest: "/manifest.json",
   icons: {
@@ -30,19 +30,19 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "PulseNow",
+    title: "Kk777",
     startupImage: "/brand/fav-icons/apple-touch-icon.png",
   },
   openGraph: {
     type: "website",
-    title: "PulseNow — Provably Fair Crypto Casino",
+    title: "Kk777 — Provably Fair Crypto Casino",
     description: "Provably Fair · Instant Withdrawals · 1% House Edge.",
-    siteName: "PulseNow",
-    images: [{ url: ogImage, width: 1200, height: 630, alt: "PulseNow" }],
+    siteName: "Kk777",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "Kk777" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PulseNow — Provably Fair Crypto Casino",
+    title: "Kk777 — Provably Fair Crypto Casino",
     description: "Provably Fair · Instant Withdrawals · 1% House Edge.",
     images: [ogImage],
   },

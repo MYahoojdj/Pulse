@@ -37,7 +37,7 @@
 
 You can view a fully working demo at [demo-nextjs-with-supabase.vercel.app](https://demo-nextjs-with-supabase.vercel.app/).
 
-## Deploy PulseNow to Cloudflare Workers
+## Deploy Kk777 to Cloudflare Workers
 
 Connect this repository to the production Worker named `pulse` in the production Cloudflare account. Use the repository root and Node.js 22.
 
@@ -46,9 +46,9 @@ Connect this repository to the production Worker named `pulse` in the production
 | Build command | `npm run cloudflare:build` |
 | Deploy command | `npm run cloudflare:deploy` |
 
-- In **Builds**, set `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL`, and `NEXT_PUBLIC_SANDBOX_MODE` for PulseNow. Next.js embeds these values at build time.
+- In **Builds**, set `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL`, and `NEXT_PUBLIC_SANDBOX_MODE` for Kk777. Next.js embeds these values at build time.
 - In the Worker's production runtime settings, add `DB_URL` and `SUPABASE_SERVICE_ROLE_KEY` as secrets. Use the Supabase transaction pooler URL for `DB_URL`. If automatic payments are enabled, configure the SolidPay runtime settings in `.env.example` and set `APP_BASE_URL` to the deployed origin.
-- Add the deployed origin's `/auth/callback` URL to the redirect allow-list in PulseNow's Supabase Auth settings.
+- Add the deployed origin's `/auth/callback` URL to the redirect allow-list in Kk777's Supabase Auth settings.
 
 ## Deploy to Vercel
 

@@ -43,7 +43,7 @@ export async function initiateJazzCash(
     pp_TxnCurrency:   "PKR",
     pp_TxnDateTime:   txnDateTime(),
     pp_BillReference: billRef,
-    pp_Description:   "PulseNow deposit",
+    pp_Description:   "Kk777 deposit",
     pp_TxnExpiryDateTime: txnDateTime(),
     pp_MSISDN:        customerMSISDN.replace(/^0/, "92"),  // 03xx → 923xx
     pp_MerchantMPIN:  "",
@@ -90,7 +90,7 @@ export async function payoutMobileWallet(
     pp_TxnCurrency:       "PKR",
     pp_TxnDateTime:       txnDateTime(),
     pp_BillReference:     withdrawalId,
-    pp_Description:       "PulseNow withdrawal",
+    pp_Description:       "Kk777 withdrawal",
     pp_TxnExpiryDateTime: txnDateTime(),
     pp_MSISDN:            recipientMSISDN.replace(/^0/, "92"),
     pp_MerchantMPIN:      "",

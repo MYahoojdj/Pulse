@@ -177,13 +177,13 @@ export function GameLoadingScreen({
         }}
       />
 
-      {/* ── Top bar — PulseNow brand mark ── */}
+      {/* ── Top bar — Kk777 brand mark ── */}
       <div className="absolute top-0 left-0 right-0 flex items-center justify-center pt-12 pb-4">
         <span
           className="font-bp-mono text-[11px] font-bold uppercase tracking-[0.35em]"
           style={{ color: `${cfg.accent}88` }}
         >
-          PulseNow
+          Kk777
         </span>
       </div>
 

@@ -33,7 +33,7 @@ export default function PrivacyPage() {
         <h1 className="text-[32px] font-black tracking-tight text-[#f4f1ff]">Privacy Policy</h1>
         <p className="mt-2 text-[12px] text-white/30">Last updated: January 2025</p>
         <p className="mt-4 text-[14px] leading-relaxed text-white/50">
-          PulseNow is committed to protecting your personal information. This Privacy Policy explains what
+          Kk777 is committed to protecting your personal information. This Privacy Policy explains what
           data we collect, how we use it, and the choices you have.
         </p>
       </div>
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
 
       <Section title="6. Cookies">
         <p>
-          PulseNow uses session cookies exclusively for authentication. These are{" "}
+          Kk777 uses session cookies exclusively for authentication. These are{" "}
           <strong className="text-white/75">httpOnly, Secure, and SameSite=Strict</strong> — they cannot be read
           by client-side scripts and are not shared with third parties.
         </p>
@@ -112,7 +112,7 @@ export default function PrivacyPage() {
 
       <Section title="8. Children">
         <p>
-          PulseNow is strictly for users aged 18 and over. We do not knowingly collect personal data
+          Kk777 is strictly for users aged 18 and over. We do not knowingly collect personal data
           from anyone under 18. If we discover that a minor has registered an account, it will be
           immediately closed and any funds returned.
         </p>

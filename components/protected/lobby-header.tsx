@@ -85,7 +85,7 @@ export function LobbyHeader({
           <button onClick={onHome} className="flex flex-1 items-center gap-2" aria-label="Home">
             <Image
               src="/brand/logo.svg"
-              alt="PulseNow"
+              alt="Kk777"
               width={150}
               height={32}
               className="h-12 lg:h-15 w-auto object-contain"
@@ -143,7 +143,7 @@ export function LobbyHeader({
             <div className="flex shrink-0 items-center justify-between border-b border-white/[0.06] px-4 py-3.5">
               <Image
                 src="/brand/logo.svg"
-                alt="PulseNow"
+                alt="Kk777"
                 width={110}
                 height={28}
                 className="h-12 lg:h-15 w-auto object-contain"

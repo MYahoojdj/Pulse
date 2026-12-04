@@ -20,7 +20,7 @@ const FIELDS: {
   { key: "email", label: "Email", placeholder: "support@pulsenow.xyz", icon: Mail, inputMode: "email" },
   { key: "phone", label: "Phone", placeholder: "+92 300 1234567", icon: Phone, inputMode: "tel" },
   { key: "whatsapp", label: "WhatsApp", placeholder: "+92 300 1234567", icon: MessageCircle, inputMode: "tel" },
-  { key: "telegram", label: "Telegram", placeholder: "@PulseNowSupport", icon: Send, inputMode: "text" },
+  { key: "telegram", label: "Telegram", placeholder: "@Kk777Support", icon: Send, inputMode: "text" },
 ];
 
 const inputCls =
