@@ -52,7 +52,6 @@ export default async function Home({
   const betCount = Number(todayStatsRes?.[0]?.betCount ?? 0);
   const totalWagered = Number(todayStatsRes?.[0]?.totalWagered ?? 0);
 
-  const banner = activePromos.filter((p) => p.type === "banner");
   const toast = activePromos.filter((p) => p.type === "toast");
   const modal = activePromos.filter((p) => p.type === "modal");
 
@@ -86,7 +85,7 @@ export default async function Home({
       avatarUrl={avatarUrl}
       betCount={betCount}
       totalWagered={totalWagered}
-      promos={{ banner, toast, modal }}
+      promos={{ toast, modal }}
       games={lobbyGames}
     />
   );

@@ -1,14 +1,12 @@
 "use client";
 
 import { Coins, ShieldCheck } from "lucide-react";
-import { FinanceDrawerTrigger } from "@/components/protected/finance-drawer-trigger";
-import { BannerSlider } from "@/components/promotions/banner-slider";
 import { LobbyPromotionToasts } from "@/components/promotions/lobby-promotion-toasts";
 import { LobbyPromotionModals } from "@/components/promotions/promotion-modal-client";
 import { CARD_ART } from "@/components/protected/game-card-art";
+import { LobbyImageSlider } from "./lobby-image-slider";
 import { type GameSlug, type RegistryGame } from "@/lib/games-catalogue";
 
-type BannerPromos = React.ComponentProps<typeof BannerSlider>["promos"];
 type ToastPromos = React.ComponentProps<typeof LobbyPromotionToasts>["toasts"];
 type ModalPromos = React.ComponentProps<typeof LobbyPromotionModals>["modals"];
 
@@ -26,7 +24,6 @@ export function LobbyGrid({
   games,
   betCount,
   totalWagered,
-  banner,
   toast,
   modal,
   onSelectGame,
@@ -34,7 +31,6 @@ export function LobbyGrid({
   games: RegistryGame[];
   betCount: number;
   totalWagered: number;
-  banner: BannerPromos;
   toast: ToastPromos;
   modal: ModalPromos;
   onSelectGame: (slug: GameSlug) => void;
@@ -80,48 +76,7 @@ export function LobbyGrid({
         />
       </div>
 
-      {/* ── Promo banner ── */}
-      {banner.length > 0 ? (
-        <BannerSlider promos={banner} />
-      ) : (
-        <div className="relative overflow-hidden rounded-[24px] border border-bp-accent/25 bg-[radial-gradient(ellipse_at_top_right,rgba(242,154,11,0.28),transparent_50%),radial-gradient(ellipse_at_bottom_left,rgba(120,80,220,0.2),transparent_50%),linear-gradient(160deg,#1c0d00,#100d1e_55%,#090714)]">
-          <div className="pointer-events-none absolute -right-2 top-0 select-none font-bp-mono text-[100px] font-black leading-none text-bp-accent/[0.055]">
-            100%
-          </div>
-          <div className="pointer-events-none absolute -bottom-8 -right-8 h-36 w-36 rounded-full border border-bp-accent/[0.08]" />
-          <div className="pointer-events-none absolute -bottom-4 -right-4 h-24 w-24 rounded-full border border-bp-accent/[0.06]" />
-          <div className="relative z-10 p-5">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-bp-accent/35 bg-bp-accent/10 px-2.5 py-1 font-bp-mono text-[10px] font-bold uppercase tracking-widest text-bp-accent">
-              <span className="h-1.5 w-1.5 rounded-full bg-bp-accent" />
-              Welcome Bonus
-            </span>
-            <h2 className="mt-3 text-[22px] font-black leading-tight tracking-tight text-bp-text">
-              100% match on your
-              <br />
-              first deposit
-            </h2>
-            <p className="mt-1.5 text-[12px] leading-relaxed text-white/40">
-              Deposit now and we&apos;ll double it instantly.
-              <br />
-              No wagering requirement.
-            </p>
-            <div className="mt-4 flex items-center gap-2.5">
-              <FinanceDrawerTrigger
-                action="deposit"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-b from-bp-accent to-[#c97e08] px-5 py-2.5 font-bp-ui text-[13px] font-black text-[#1b1305] shadow-[0_3px_14px_rgba(242,154,11,0.45)] transition-all hover:opacity-90 active:scale-[0.98]"
-              >
-                Deposit now →
-              </FinanceDrawerTrigger>
-              <FinanceDrawerTrigger
-                action="withdraw"
-                className="inline-flex items-center rounded-xl border border-white/[0.1] bg-white/[0.05] px-4 py-2.5 font-bp-ui text-[13px] font-semibold text-white/55 transition-colors hover:border-white/20 hover:text-white/80"
-              >
-                Withdraw
-              </FinanceDrawerTrigger>
-            </div>
-          </div>
-        </div>
-      )}
+      <LobbyImageSlider />
 
       {/* ── Toast / modal promotions ── */}
       {toast.length > 0 && <LobbyPromotionToasts toasts={toast} />}

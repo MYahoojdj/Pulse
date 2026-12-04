@@ -10,7 +10,6 @@ import { GameExitProvider } from "./game-exit-context";
 import { isGameSlug, type GameSlug, type RegistryGame } from "@/lib/games-catalogue";
 
 type Promos = {
-  banner: React.ComponentProps<typeof LobbyGrid>["banner"];
   toast: React.ComponentProps<typeof LobbyGrid>["toast"];
   modal: React.ComponentProps<typeof LobbyGrid>["modal"];
 };
@@ -133,7 +132,6 @@ export function LobbyInner({
           games={games}
           betCount={betCount}
           totalWagered={totalWagered}
-          banner={promos.banner}
           toast={promos.toast}
           modal={promos.modal}
           onSelectGame={openGame}
