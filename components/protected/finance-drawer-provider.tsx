@@ -30,6 +30,8 @@ interface FinanceDrawerContextValue {
   openFinance: (view?: FinanceView) => void;
   balance: number | null;
   currency: string;
+  balanceLoading: boolean;
+  balanceError: string | null;
   refresh: () => void;
   isLoggedIn: boolean;
 }
@@ -136,8 +138,11 @@ export function ProtectedFinanceProvider({
   const remainingToUnlock = Math.max(0, WITHDRAW_MIN_TOTAL_DEPOSIT - totalDeposited);
 
   return (
-    <FinanceDrawerContext.Provider value={{ openFinance, balance: summary?.balance ?? null, currency: summary?.currency ?? "PKR", refresh: loadSummary, isLoggedIn }}>
-      <div className="!pb-[70px] relative w-full max-w-[600px] flex flex-col m-auto">
+    <FinanceDrawerContext.Provider value={{ openFinance, balance: summary?.balance ?? null, currency: summary?.currency ?? "PKR", balanceLoading: loadingSummary, balanceError: summaryError, refresh: loadSummary, isLoggedIn }}>
+      <div
+        className="relative m-auto flex w-full max-w-[var(--bp-content-width)] flex-col"
+        style={{ paddingBottom: "calc(var(--bp-nav-height) + env(safe-area-inset-bottom))" }}
+      >
         {children}
       </div>
 

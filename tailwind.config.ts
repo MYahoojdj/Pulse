@@ -58,7 +58,13 @@ export default {
         bp: {
           bg:     "#090714",  // deep background
           mid:    "#0d0b1e",  // slightly lighter bg / card bg
+          surface: "var(--bp-surface-1)",
+          "surface-raised": "var(--bp-surface-2)",
+          "border-subtle": "var(--bp-border-subtle)",
+          "text-muted": "var(--bp-text-muted)",
+          danger: "var(--bp-danger)",
           accent: "#f29a0b",  // amber — primary CTA / highlights
+          "accent-foreground": "var(--bp-accent-foreground)",
           win:    "#5eead4",  // teal — win states
           lose:   "#ff5d73",  // red — loss / danger
           text:   "#f4f1ff",  // primary text
@@ -69,6 +75,12 @@ export default {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+        row: "var(--bp-radius-row)",
+        hero: "var(--bp-radius-hero)",
+      },
+      boxShadow: {
+        "bp-accent": "var(--bp-accent-shadow)",
+        "bp-card": "var(--bp-card-shadow)",
       },
 
       // ── BetPulse font families ────────────────────────────────────────────

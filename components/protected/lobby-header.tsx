@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
-  ChevronRight, Headphones, LayoutGrid, Menu, Search, Trophy, User, Users, X,
+  ChevronRight, Headphones, LayoutGrid, Menu, Search, Trophy, User, Users, X, Wallet,
   type LucideIcon,
 } from "lucide-react";
 import { useFinanceDrawer } from "@/components/protected/finance-drawer-provider";
@@ -21,12 +21,14 @@ const ACCOUNT_LINKS: { label: string; icon: LucideIcon; href: string }[] = [
 export function LobbyHeader({
   email,
   isLoggedIn = true,
+  fallbackBalance,
   games,
   onSelectGame,
   onHome,
 }: {
   email?: string;
   isLoggedIn?: boolean;
+  fallbackBalance: number;
   games: RegistryGame[];
   onSelectGame: (slug: GameSlug) => void;
   onHome: () => void;
@@ -58,54 +60,53 @@ export function LobbyHeader({
     return () => { document.body.style.overflow = ""; };
   }, [open]);
 
-  const displayBalance =
-    balance !== null
-      ? balance.toLocaleString("en-PK", {
-        minimumFractionDigits: balance >= 1_000 ? 0 : 2,
-        maximumFractionDigits: balance >= 1_000 ? 0 : 2,
-      })
-      : "—";
+  const displayBalance = (balance ?? fallbackBalance).toLocaleString("en-PK", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
 
   return (
     <>
       {/* ── Sticky header bar ──────────────────────────────────────────────── */}
       <header
-        className="sticky top-0 z-30 border-b border-white/[0.06] bg-bp-bg/95 backdrop-blur-md"
+        className="sticky top-0 z-30 border-b border-bp-border-subtle bg-[var(--bp-nav-background)] shadow-[0_8px_24px_rgba(0,0,0,0.12)] backdrop-blur-xl"
         style={{ paddingTop: "env(safe-area-inset-top)" }}
       >
-        <div className="flex h-14 items-center gap-3 px-4">
+        <div className="flex h-14 items-center gap-2 px-3">
           <button
             onClick={openDrawer}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.04] text-white/60 transition-colors hover:bg-white/[0.08] hover:text-white"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-bp-border-subtle bg-white/[0.04] text-white/75 transition-colors hover:bg-white/[0.08] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bp-accent"
             aria-label="Open menu"
           >
             <Menu className="h-5 w-5" />
           </button>
 
-          <button onClick={onHome} className="flex flex-1 items-center gap-2" aria-label="Home">
+          <button onClick={onHome} className="flex min-w-0 flex-1 items-center gap-2" aria-label="Home">
             <Image
               src="/brand/logo.svg"
               alt="Kk777"
-              width={150}
-              height={32}
-              className="h-12 lg:h-15 w-auto object-contain"
+              width={713}
+              height={210}
+              className="h-8 w-auto max-w-full object-contain"
               priority
             />
           </button>
 
           {isLoggedIn ? (
-            <div className="flex items-center gap-2">
-              <div className="flex items-center gap-1 rounded-xl border border-white/[0.08] bg-white/[0.04] px-2.5 py-1.5">
-                <span className="font-bp-mono text-[9px] text-white/35">{currency}</span>
-                {balance === null ? (
-                  <span className="h-3 w-12 animate-pulse rounded bg-white/[0.08]" />
-                ) : (
-                  <span className="font-bp-mono text-[11px] font-bold tabular-nums text-bp-text">{displayBalance}</span>
-                )}
-              </div>
+            <div className="flex shrink-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => openFinance("menu")}
+                aria-label={`Open wallet, ${currency} ${displayBalance}`}
+                className="flex min-h-9 shrink-0 items-center gap-1.5 rounded-xl border border-bp-border-subtle bg-white/[0.04] px-2.5 text-white/80 transition-colors hover:bg-white/[0.08] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bp-accent"
+              >
+                <Wallet className="h-4 w-4 shrink-0 text-bp-accent" />
+                <span className="font-bp-mono text-[10px] font-semibold text-white/70">{currency}</span>
+                <span className="font-bp-mono text-[11px] font-bold tabular-nums text-bp-text">{displayBalance}</span>
+              </button>
               <button
                 onClick={() => openFinance("deposit")}
-                className="rounded-xl bg-gradient-to-b from-bp-accent to-[#c97e08] px-3.5 py-1.5 font-bp-ui text-[12px] font-black text-[#1b1305] shadow-[0_2px_10px_rgba(242,154,11,0.35)] transition-opacity hover:opacity-90 active:scale-95"
+                className="h-9 shrink-0 rounded-xl bg-[image:var(--bp-accent-gradient)] px-3 font-bp-ui text-[12px] font-black text-bp-accent-foreground shadow-bp-accent transition-all hover:brightness-105 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bp-accent"
               >
                 Deposit
               </button>
@@ -114,13 +115,13 @@ export function LobbyHeader({
             <div className="flex items-center gap-2">
               <button
                 onClick={() => openAuth("login")}
-                className="rounded-xl border border-white/[0.08] bg-white/[0.04] px-3 py-1.5 font-bp-ui text-[12px] font-semibold text-white/70 transition-colors hover:border-white/20 hover:text-white"
+                className="h-9 shrink-0 rounded-xl border border-bp-border-subtle bg-white/[0.04] px-3 font-bp-ui text-[12px] font-semibold text-white/80 transition-colors hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bp-accent"
               >
                 Login
               </button>
               <button
                 onClick={() => openAuth("signup")}
-                className="rounded-xl bg-gradient-to-b from-bp-accent to-[#c97e08] px-3.5 py-1.5 font-bp-ui text-[12px] font-black text-[#1b1305] shadow-[0_2px_10px_rgba(242,154,11,0.35)] transition-opacity hover:opacity-90 active:scale-95"
+                className="h-9 shrink-0 rounded-xl bg-[image:var(--bp-accent-gradient)] px-3 font-bp-ui text-[12px] font-black text-bp-accent-foreground shadow-bp-accent transition-all hover:brightness-105 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bp-accent"
               >
                 Register
               </button>
@@ -144,8 +145,8 @@ export function LobbyHeader({
               <Image
                 src="/brand/logo.svg"
                 alt="Kk777"
-                width={110}
-                height={28}
+                width={713}
+                height={210}
                 className="h-12 lg:h-15 w-auto object-contain"
               />
               <button

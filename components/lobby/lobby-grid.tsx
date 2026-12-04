@@ -287,11 +287,11 @@ function StatChip({
   marker: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-1 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.02] px-3 py-2 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+    <div className="flex h-8 flex-1 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-bp-border-subtle bg-gradient-to-b from-white/[0.06] to-white/[0.02] px-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
       {marker}
-      <span className="text-[10px] font-medium text-white/45">{label}</span>
+      <span className="text-[12px] font-medium text-white/65">{label}</span>
       <span className="flex items-baseline gap-0.5 font-bp-mono text-[12px] font-black leading-none tabular-nums text-bp-text">
-        {prefix && <span className="text-[8px] font-bold text-white/35">{prefix}</span>}
+        {prefix && <span className="text-[10px] font-bold text-white/50">{prefix}</span>}
         {value}
       </span>
     </div>

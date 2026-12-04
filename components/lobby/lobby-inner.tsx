@@ -120,10 +120,11 @@ export function LobbyInner({
 
   return (
     <>
-      <div className="flex relative min-h-full flex-col bg-bp-bg font-bp-ui pb-20">
+      <div className="relative flex min-h-full flex-col bg-bp-bg font-bp-ui">
         <LobbyHeader
           email={email}
           isLoggedIn={isLoggedIn}
+          fallbackBalance={serverBalance}
           games={games}
           onSelectGame={openGame}
           onHome={closeGame}

@@ -4,6 +4,29 @@
 
 @layer base {
   :root {
+    --bp-surface-1: #100e1f;
+    --bp-surface-2: #141228;
+    --bp-border-subtle: rgba(255, 255, 255, 0.075);
+    --bp-text-muted: #a4a1b5;
+    --bp-text-secondary: #c1bece;
+    --bp-danger: #ff6b81;
+    --bp-danger-dim: rgba(255, 107, 129, 0.1);
+    --bp-danger-border: rgba(255, 107, 129, 0.24);
+    --bp-skeleton: rgba(255, 255, 255, 0.1);
+    --bp-accent-gradient: linear-gradient(135deg, #f29a0b 0%, #e88700 100%);
+    --bp-accent-shadow: 0 5px 18px rgba(242, 154, 11, 0.24);
+    --bp-card-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    --bp-accent-foreground: #1b1305;
+    --bp-nav-background: rgba(9, 7, 20, 0.92);
+    --bp-profile-header:
+      radial-gradient(circle at top right, rgba(242, 154, 11, 0.14), transparent 42%),
+      linear-gradient(180deg, #0d0b1e 0%, #090714 100%);
+    --bp-radius-row: 12px;
+    --bp-radius-hero: 16px;
+    --bp-radius-pill: 999px;
+    --bp-content-width: 430px;
+    --bp-nav-height: 68px;
+
     --background: 222 20% 7%;
     --foreground: 210 20% 95%;
     --card: 222 20% 10%;
@@ -47,6 +70,25 @@
     --input: 222 20% 15%;
     --ring: 43 95% 55%;
     --radius: 0.75rem;
+  }
+}
+
+@layer components {
+  .profile-health-fill {
+    transition: width 650ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .profile-copy-button,
+  .profile-menu-item {
+    transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-health-fill,
+  .profile-copy-button,
+  .profile-menu-item {
+    transition: none;
   }
 }
 
